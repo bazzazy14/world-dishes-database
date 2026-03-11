@@ -1,0 +1,9 @@
+Japan is an island nation located in East Asia, known for its unique blend of ancient traditions and cutting-edge technology. With a population of over 120 million, Japan is a world leader in various industries, including automotive manufacturing, electronics, and robotics. Tokyo, the capital, is one of the largest and most vibrant cities globally, renowned for its culture, shopping, and cuisine. Japan's natural beauty includes stunning landscapes, from Mount Fuji to the cherry blossoms in spring. Despite its relatively small land area, Japan is one of the world’s largest economies and has a rich cultural heritage that includes tea ceremonies, calligraphy, and a deep appreciation for nature.
+
+Name: Japan
+Dish: Sushi
+Population: 123.3 million
+Capital: Tokyo
+Area: 377,975 square miles
+Currency: Japanese Yen
+Link: https://youtu.be/f4sLdhS1JAc?si=-qoEnecZLi_fMCCZ

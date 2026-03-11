@@ -1,0 +1,5 @@
+Japan,Sushi,123.3,Tokyo,377975,Japanese Yen,https://youtu.be/f4sLdhS1JAc?si=-qoEnecZLi_fMCCZ
+Korea,Kimchi,51.6,Seoul,100210,Korean Won,https://youtu.be/6llQB4p9NT4?si=AWOz82SukzRyd5sW
+Philippines,Adobo,116.3,Manila,300000,Philippine Peso,https://youtu.be/9Mzw4Ln-nNk?si=i8Y3gs_YY_iJ5r1H
+Thailand,Pad Thai,71.6,Bangkok,513120,Thai Baht,https://youtu.be/O3PkV_4Rb2g?si=l5FJRNk9A0B5hpHK
+Indonesia,Nasi Goreng,285.7,Jakarta,1904569,Indonesian Rupiah,https://youtu.be/J4zglX9Jpcs?si=E2rWjTU9frhlZXp8

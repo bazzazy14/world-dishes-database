@@ -1,0 +1,8 @@
+Tacos are a staple of Mexican cuisine, consisting of a soft or hard tortilla filled with a variety of ingredients such as meats (like beef, chicken, or pork), seafood, beans, cheese, and fresh vegetables. Often garnished with salsa, cilantro, and lime, tacos are beloved for their bold flavors and versatility. This dish is commonly enjoyed as street food in Mexico, where it is served in numerous variations depending on the region, and has gained international popularity for its delicious and satisfying qualities.
+
+Name: Mexico
+Dish: Tacos
+Population: 131.4 million
+Capital: Mexico City
+Area: 1,964,375 square miles
+Currency: Mexican Peso

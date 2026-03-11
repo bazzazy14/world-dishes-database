@@ -1,0 +1,8 @@
+Pizza is one of the most famous dishes in the world, originating from Naples, Italy. It consists of a round, flat dough base topped with tomato sauce, cheese (typically mozzarella), and various toppings like vegetables, meats, or seafood. Pizza’s simplicity, coupled with its ability to be endlessly customized, has made it a favorite in many countries. Traditional Italian pizza, especially the Margherita, is known for its fresh, high-quality ingredients and thin, crispy crust, making it an iconic representation of Italian cuisine.
+
+Name: Italy
+Dish: Pizza
+Population: 59.1 million
+Capital: Rome
+Area: 301,340 square miles
+Currency: Euro

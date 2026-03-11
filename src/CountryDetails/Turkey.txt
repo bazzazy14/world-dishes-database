@@ -1,0 +1,8 @@
+Kebab is a popular Turkish dish made by grilling or skewering meat, usually lamb, beef, or chicken, often seasoned with spices like cumin, paprika, and garlic. The meat is traditionally served with flatbread, rice, or vegetables, and sometimes accompanied by yogurt or a tomato-based sauce. Kebab has become a favorite in many countries, with variations of the dish found across the Middle East, Europe, and beyond. In Turkey, it is considered a national dish and is enjoyed in both street food form and as part of larger, more formal meals.
+
+Name: Turkey
+Dish: Kebab
+Population: 87.6 million
+Capital: Ankara
+Area: 783,562 square miles
+Currency: Turkish Lira

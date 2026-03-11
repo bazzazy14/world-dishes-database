@@ -1,0 +1,10 @@
+Afghanistan,Bolani,39.8,Kabul,652864,Afghani,https://youtu.be/T6usr-C3lcQ?si=JmDPMw9sVIwUmzJ6
+Austria,Wiener Schnitzel,9.0,Vienna,83878,Euro,https://youtu.be/WetQZGX6odw?si=OIFJlOu_ncNVUgrE
+Bolivia,Silpancho,11.8,Sucre,1098581,Boliviano,https://youtu.be/g6Z01EWB6oE?si=_zXYq9bFeI9TvLAZ
+Brazil,Feijoada,214.0,Brasilia,8515767,Brazilian Real,https://youtu.be/YZ1LxlwtUxM?si=Xx2wNYjWq7RZwabl
+Bulgaria,Shkembe Chorba,6.9,Sofia,110372,Bulgarian Lev,https://youtu.be/SlVmp7zBbKU?si=3CzUppYD8vuQJ-ty
+Canada,Poutine,39.9,Ottawa,9984670,Canadian Dollar,https://youtu.be/T2tHzbaFh4Q?si=A_1re5YexiQBwBUe
+China,Peking Duck,1417.0,Beijing,9596961,Renminbi,https://youtu.be/d83eAANqXjk?si=vkQErXyhxz1OoK7D
+Egypt,Koshari,117.5,Cairo,1002450,Egyptian Pound,https://youtu.be/hO1tzmi1V5g?si=U3eQGU1pyUMxYb9O
+France,Coq au Vin,66.6,Paris,551695,Euro,https://youtu.be/mu7T6y-tvMs?si=o-2zTJElARcGqp6F
+Germany,Sauerbraten,84.2,Berlin,357022,Euro,https://youtu.be/GBbUmiH23-0?si=YxWQGDuPRZ6ZV2rJ
